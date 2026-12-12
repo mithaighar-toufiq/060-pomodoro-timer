@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#60 Pomodoro Timer — Beginner</title><link rel="stylesheet" href="style.css"></head><body>
+<header><svg class="logo" viewBox="0 0 64 64"><circle cx="32" cy="38" r="22" fill="#dc2626"/><path d="M32 16c-2-6 2-10 8-11-1 6-4 9-8 11zm0 0c2-6-2-10-8-11 1 6 4 9 8 11z" fill="#16a34a"/></svg>
+<h1>#60 Pomodoro Timer</h1><p>Beginner &middot; Focus 25, rest 5</p></header>
+<main><div class="circle" id="circle"><div id="phase">Focus</div><div id="time">25:00</div><div id="session">Session 1</div></div>
+<div><button id="start">Start</button><button class="alt" id="pause">Pause</button><button class="alt" id="reset">Reset</button><button class="alt" id="skip">Skip Phase</button></div>
+<section class="card"><label>Task label<input type="text" id="task" placeholder="What are you working on?"></label>
+<label>Focus minutes <input type="number" id="focusMin" value="25" min="1" max="120"></label>
+<label>Break minutes <input type="number" id="breakMin" value="5" min="1" max="60"></label>
+<label>Long break after 4 sessions (minutes) <input type="number" id="longMin" value="15" min="1" max="60"></label>
+<button id="apply">Apply Durations</button><p id="msg"></p></section>
+<section class="card"><h2>Stats (saved locally)</h2><p>Completed focus sessions: <b id="done">0</b></p><p>Total focus minutes: <b id="mins">0</b></p>
+<button class="alt" id="clearStats">Clear Stats</button></section></main>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script>
+</body></html>
